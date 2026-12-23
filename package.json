@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.26",
+    "@tensorpass/aiconnect-react": "0.1.26",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.5"
+  },
+  "private": true,
+  "name": "playback-check-aiconnect",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test check.test.mjs",
+    "build": "vite build"
+  }
+}
